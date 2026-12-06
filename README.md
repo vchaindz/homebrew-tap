@@ -5,8 +5,13 @@ the tunnel really works: live handshake checks, latency, packet loss and
 traffic.
 
 ```sh
-brew install --cask vchaindz/tap/passage
+brew tap vchaindz/tap
+brew trust --cask vchaindz/tap/passage
+brew install --cask passage
 ```
+
+Homebrew asks you to trust casks from taps outside its own catalog;
+`brew trust` does that for this one cask only.
 
 On first launch, allow Passage's network extension in System Settings →
 General → Login Items & Extensions.
