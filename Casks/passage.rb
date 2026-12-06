@@ -10,7 +10,7 @@ cask "passage" do
   desc "WireGuard client that shows whether the tunnel really works"
   homepage "https://github.com/vchaindz/homebrew-tap"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Passage.app"
 
