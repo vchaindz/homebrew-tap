@@ -2,8 +2,8 @@
 # repository named homebrew-tap: Casks/passage.rb. Scripts/release-homebrew.sh
 # fills in version and sha256.
 cask "passage" do
-  version "0.1.1"
-  sha256 "7dd7de0541a094125bbaa446aadd5ae07b874700f0c8cc05e51bac6ec438da8b"
+  version "0.1.2"
+  sha256 "05143e4a8cc307b3dce13844d6bb48f682257237d6e1eafcac80424074351791"
 
   url "https://github.com/vchaindz/homebrew-tap/releases/download/v#{version}/Passage-#{version}.zip"
   name "Passage"
